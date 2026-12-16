@@ -1,40 +1,33 @@
 # Superconductor Research
 
-Superconductor Research studies how changes in electronic structure and electron–phonon interactions affect pairing and spatial response. The program starts with models whose assumptions can be tested, then asks which measurements could support a prediction for a material.
+Superconductor Research is an independent theoretical and computational research project. We study how electronic structure and electron–phonon interactions affect pairing and spatial response, and which measurements can distinguish the resulting predictions.
 
 ## Research leadership
 
-Oleg Aleshkevych — Independent Researcher and Project Lead, Ukraine. Graduate of Kyiv National University (1992), with a background in radiophysics and solid-state electronics.
+Oleg Aleshkevych is an independent researcher and project lead based in Ukraine. He graduated from Kyiv National University in 1992 and has a background in radiophysics and solid-state electronics.
 
-## Long-term scientific objective
+## Scientific objective
 
-The long-term objective of Superconductor Research is to investigate scientifically credible pathways towards room-temperature superconductivity at ambient pressure through theoretical analysis, computational modeling, and rigorous verification.
+Our long-term objective is to investigate scientifically credible pathways toward room-temperature superconductivity at ambient pressure. The project has not achieved room-temperature superconductivity. Its present work is theoretical and computational. Experimental validation would require appropriate data and collaboration with measurement groups.
 
-The project does not claim to have achieved room-temperature superconductivity.
+## Research questions and methods
 
-## Qualified results
+We investigate whether redistributing interaction strength can improve pairing and spatial response under common resource and stability constraints, and which microscopic inputs are needed to predict those changes. Our methods include operator comparison, implicit differentiation, self-consistent numerical solutions, sensitivity and identifiability analysis, and rigorous interval enclosures for specified models.
 
-| Work | Qualification | Result and scope |
-|---|---|---|
-| HYD‑R001 | Accepted with limitations after two closure reviews | Reproduction checks supported selected finite synthetic comparisons, including sensitivity of the sign of a model response to the treatment of electronic renormalization. The sign for the baseline full-bandwidth calculation remains uncertified. Material applicability and the continuum limit are open. |
-| CYCLE03 | Selected mathematical results confirmed or conditional | Exact checks confirmed spectral ordering statements for specified synthetic inputs. With common positive frozen normal weights, a strict ordering of represented kernel entries yields a strict leading-eigenvalue comparison at fixed temperature under the stated positivity assumptions. Ordering of self-consistent global pairing thresholds remains open. |
-| Interval certification | Strict enclosures reproduced for pinned synthetic cases; software remediation awaits independent acceptance | Interval calculations and a separate Arb replay reproduced separated stiffness bounds at matched temperatures for selected synthetic states. Finite-operator results and claims involving an infinite frequency tail require different certificates. Coverage applies to the pinned cases and their stated assumptions. |
-| SC‑PREDICT | Implemented and tested within the synthetic contract | The kernel verifies affine box certificates in exact rational arithmetic and uses Arb to bound a simplified pairing-temperature surrogate. Fifteen tests passed in each of ordinary and optimized Python. The Sn isotope, MgB₂ pressure and MgB₂ biaxial-strain pilots all have insufficient qualified input data. |
+The project is qualifying synthetic benchmarks and assessing which experimental data could support an independent prediction test. Model pairing temperatures and measured superconducting transition temperatures are tracked separately.
 
-A model pairing temperature describes the onset of pairing in that model. Comparison with a measured superconducting transition requires a separate account of model discrepancy and experimental uncertainty.
+## Results at a glance
 
-## How results are checked
+- **HYD-R001:** Accepted with limitations. A separate computational replay passed 115 of 115 tests in the specified synthetic workflow. The baseline full-bandwidth response sign remains uncertified.
+- **Finite synthetic models:** Fixed-parameter certificates isolate eight local pairing roots across four configurations. A separate finite benchmark has a qualified uniform normal branch and a unique pairing crossing within its specified temperature window.
+- **SC-PREDICT:** The prototype checks exact affine certificates and bounds a simplified synthetic pairing-temperature surrogate. Fifteen tests passed in each Python mode, ordinary and optimized. All three experimental pilots remain data-insufficient.
 
-A result advances from an authored argument or calculation to qualification when its assumptions, inputs and evidence can be checked. Reviews retain failed runs, withdrawn claims and counterexamples so later work can identify which conclusions still hold. See [Verification methodology](VERIFICATION.md) and the [six-month research program](RESEARCH_PROGRAM.md).
+See the [results register](RESEARCH_RESULTS.md) for qualification and scope.
 
-## Research infrastructure
+## How we work
 
-The project uses an AI-assisted multi-agent workflow with separate roles for derivation, implementation and verification. Mathematical checks examine assumptions, limiting cases and counterexamples. Separate computational implementations check selected results. Versioned inputs, recorded environments, checksums and verified checkpoint recovery make replays traceable. AI-assisted reviews are internal research checks.
-
-- **HYD-R001.** The independent closure replay passed 115 of 115 tests in the accepted synthetic workflow.
-- **SC-PREDICT.** Qualification passed 15 of 15 tests in each Python mode, ordinary and optimized.
-- **Finite synthetic interval pilot.** Four configurations passed interval certification, with eight local pairing-temperature root enclosures across two model families and two fixed perturbation values, each with two spectral endpoints. The fixed-parameter certificates cover a finite operator with 321 Matsubara frequencies and 2,001 energy quadrature nodes. Uniform continuation, global thresholds and the infinite-frequency limit remain outside this qualification.
+An AI-assisted multi-agent workflow separates derivation, implementation and checking. We record assumptions and versions, use independent computational implementations where available, and test counterexamples and failure cases. AI-assisted checks are internal research checks. See [reproducibility](REPRODUCIBILITY.md) and the [research roadmap](RESEARCH_ROADMAP.md).
 
 ## Scientific collaboration
 
-Superconductor Research welcomes collaboration with universities, research institutions, and materials science laboratories interested in superconductivity theory, computational physics, mathematical verification, and experimental validation.
+We welcome collaboration with researchers and laboratories in superconductivity, computational physics, materials science and experimental validation. See [what we can contribute and what we seek from partners](SCIENTIFIC_COLLABORATION.md).
