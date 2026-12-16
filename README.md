@@ -1,52 +1,74 @@
 # Superconductor Research
 
-Superconductor Research is an independent theoretical and computational research project. We study how electronic structure and electron–phonon interactions affect pairing and spatial response, and which measurements can distinguish the resulting predictions.
+An independent theoretical and computational research project exploring the mechanisms of superconductivity.
 
-## Research leadership
+**Research lead:** Oleg Aleshkevych, Ukraine. Graduate of Kyiv National University (1992), with a background in radiophysics and solid-state electronics.
 
-Oleg Aleshkevych is an independent researcher and project lead based in Ukraine. He graduated from Kyiv National University in 1992 and has a background in radiophysics and solid-state electronics.
+## Our goal
 
-## Scientific objective
+Identify scientifically credible pathways toward room-temperature superconductivity at ambient pressure. We study how electronic structure and interactions may improve superconducting properties, and how those predictions can be tested.
 
-Our long-term objective is to investigate scientifically credible pathways toward room-temperature superconductivity at ambient pressure. The project has not achieved room-temperature superconductivity. Its present work is theoretical and computational. Experimental validation would require appropriate data and collaboration with measurement groups.
+**No room-temperature superconductivity claimed or demonstrated.** Our current work is theoretical and computational.
 
-## Research pathway and current stage
+## Research pathway
 
-The project follows an evidence-driven path from mathematical mechanisms to experimentally testable material predictions. It is not an experimental materials discovery program at present.
+The project progresses from mathematical mechanisms to predictions that can be tested on real materials.
 
-**Current position (December 2026): finite-model qualification, with experimental data assessment running in parallel.** Selected synthetic mechanisms and a uniform finite-model pairing threshold have been internally qualified. The next major milestone is an independent prediction test against a qualified material dataset; no material case has yet passed the necessary data-readiness gate.
+| Stage | Status |
+|---|---|
+| 1. Establish a reproducible research framework | Established for current benchmarks |
+| 2. Develop and verify mathematical models | Selected results qualified |
+| 3. Connect models with experimental data | **Current focus** |
+| 4. Prepare independently testable predictions | In preparation |
+| 5. Test predictions and design experiments | Planned |
+| 6. Validate promising material pathways | Future objective |
 
-| Stage | Scientific purpose | Current status |
-|---|---|---|
-| 1. Establish the research framework | Define reference problems, observables, constraints and reproducibility rules. | Established for the current synthetic benchmarks. |
-| 2. Qualify mathematical mechanisms | Test models, isolate numerical errors, establish finite-domain results and record counterexamples. | Selected results qualified with limitations; broader claims remain open. |
-| 3. Connect models to material measurements | Identify suitable experimental series and establish a defensible model-to-data mapping. | In progress; current experimental pilots are data-insufficient. |
-| 4. Assess identifiability and prediction readiness | Determine which physical parameters are constrained and freeze an independent prediction protocol. | Methods under development; material-level readiness not established. |
-| 5. Test predictions and formulate experimental hypotheses | Compare predictions with withheld measurements and specify experiments capable of distinguishing competing mechanisms. | Planned, subject to qualified data and partner input. |
-| 6. Validate candidate material pathways | Seek independent theoretical and experimental assessment of supported hypotheses. | Future objective; no new material has been experimentally validated by this project. |
+These stages may overlap. Progress depends on scientific evidence, not fixed deadlines.
 
-These stages are evidence gates, not a percentage of progress toward room-temperature superconductivity. Mathematical qualification and data assessment may overlap. A pairing threshold in a synthetic model is not a measured superconducting transition in a material.
+## Where we are today (December 2026)
 
-For the detailed [research roadmap](RESEARCH_ROADMAP.md), [six-month research program](RESEARCH_PROGRAM.md) and [collaboration opportunities](SCIENTIFIC_COLLABORATION.md), follow the linked documents.
+We have verified selected mathematical models and are assessing which real-material measurements can support meaningful predictions.
 
-## Research questions and methods
+**Qualified synthetic results:**
 
-We investigate whether redistributing interaction strength can improve pairing and spatial response under common resource and stability constraints, and which microscopic inputs are needed to predict those changes. Our methods include operator comparison, implicit differentiation, self-consistent numerical solutions, sensitivity and identifiability analysis, and rigorous interval enclosures for specified models.
+- **HYD-R001:** Independent reproduction of selected computational results (115/115 tests); accepted with limitations.
+- **Finite-model interval pilot:** Rigorous numerical bounds for eight local pairing solutions.
+- **Uniform finite model:** A unique physical normal-state solution and a unique pairing threshold within the specified temperature window.
+- **SC-PREDICT:** A prototype prediction tool passed 15/15 synthetic tests in each Python mode.
 
-The project is qualifying synthetic benchmarks and assessing which experimental data could support an independent prediction test. Model pairing temperatures and measured superconducting transition temperatures are tracked separately.
+**Limits:** These results do not establish material applicability. Some response signs, the infinite-frequency limit and thresholds outside the certified temperature range remain unresolved. The current experimental pilots lack sufficient data. Model pairing temperatures are not measured superconducting transition temperatures. Scientific checks to date are internal project checks, not external peer review.
 
-## Results at a glance
+**Next milestone:** An independent prediction test against a qualified experimental dataset from a real material.
 
-- **HYD-R001:** Accepted with limitations. A separate computational replay passed 115 of 115 tests in the specified synthetic workflow. The baseline full-bandwidth response sign remains uncertified.
-- **Finite synthetic models:** Fixed-parameter certificates isolate eight local pairing roots across four configurations. A separate finite benchmark has a qualified uniform normal branch and a unique pairing crossing within its specified temperature window.
-- **SC-PREDICT:** The prototype checks exact affine certificates and bounds a simplified synthetic pairing-temperature surrogate. Fifteen tests passed in each Python mode, ordinary and optimized. All three experimental pilots remain data-insufficient.
-
-See the [results register](RESEARCH_RESULTS.md) for qualification and scope.
+See the [scientific results register](RESEARCH_RESULTS.md) for precise claims, methods and limitations.
 
 ## How we work
 
-An AI-assisted multi-agent workflow separates derivation, implementation and checking. We record assumptions and versions, use independent computational implementations where available, and test counterexamples and failure cases. AI-assisted checks are internal research checks. See [reproducibility](REPRODUCIBILITY.md) and the [research roadmap](RESEARCH_ROADMAP.md).
+- Mathematical models and computational experiments.
+- Separate derivation, implementation and verification roles.
+- Reproducible calculations and documented evidence.
+- Independent reproduction and rigorous numerical checks where applicable.
+- Retention of negative results and uncertainties.
+
+AI assists the research process but does not replace scientific verification.
 
 ## Scientific collaboration
 
-We welcome collaboration with researchers and laboratories in superconductivity, computational physics, materials science and experimental validation. See [what we can contribute and what we seek from partners](SCIENTIFIC_COLLABORATION.md).
+We welcome cooperation with universities, research institutes, experimental laboratories and independent researchers.
+
+**What we can contribute:** Theoretical modelling, computational studies, independent verification of calculations, reproducible research software, and collaborative analysis of experimental data and testable hypotheses.
+
+**What we seek:** Well-characterized experimental datasets, materials physics expertise, independent scientific assessment and partners for designing and conducting experiments.
+
+We aim for mutually beneficial collaborations based on transparency, reproducibility and respect for intellectual property. Experimental measurements and material synthesis require appropriately equipped partners.
+
+See [Scientific Collaboration](SCIENTIFIC_COLLABORATION.md) for details.
+
+## Further information
+
+- [Scientific results](RESEARCH_RESULTS.md)
+- [Research roadmap](RESEARCH_ROADMAP.md)
+- [Six-month research program](RESEARCH_PROGRAM.md)
+- [Verification methodology](VERIFICATION.md)
+- [Reproducibility](REPRODUCIBILITY.md)
+- [Scientific collaboration](SCIENTIFIC_COLLABORATION.md)
