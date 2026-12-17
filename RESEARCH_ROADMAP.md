@@ -11,4 +11,4 @@ The [six-month program](RESEARCH_PROGRAM.md) sets a planning horizon. Progress d
 | Design a discriminating experiment | Provide test conditions, expected observables and the measurement resolution needed to separate rival explanations. Seek a partner review of feasibility. |
 | Seek independent scientific review | Provide traceable evidence subject to usage rights, request checks of assumptions and attempt to reproduce adverse findings. Advance claims only to the scope the evidence supports. |
 
-Mathematical work and data qualification can proceed in parallel. A material recommendation depends on both.
+Two tracks proceed in parallel. The mathematical track extends rigorous results beyond current finite benchmarks. The experimental track connects predictions to measured quantities, starting with conventional reference materials and including multiband, cuprate, hydride and nickelate benchmarks. A material recommendation depends on evidence from both tracks.

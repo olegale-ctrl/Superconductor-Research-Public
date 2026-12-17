@@ -27,7 +27,7 @@ These stages may overlap. Progress depends on scientific evidence, not fixed dea
 
 ## Where we are today (December 2026)
 
-We have verified selected mathematical models and are assessing which real-material measurements can support meaningful predictions.
+We have completed interval verification of selected results in finite synthetic models. Our current focus is to test where the theory agrees with experiment and identify where it needs to change. We are starting with well-characterized conventional superconductors and will extend the comparison to multiband materials, cuprates, hydrides and nickelates.
 
 **Qualified synthetic results:**
 
@@ -38,7 +38,7 @@ We have verified selected mathematical models and are assessing which real-mater
 
 **Limits:** These results do not establish material applicability. Some response signs, the infinite-frequency limit and thresholds outside the certified temperature range remain unresolved. The current experimental pilots lack sufficient data. Model pairing temperatures are not measured superconducting transition temperatures. Scientific checks to date are internal project checks, not external peer review.
 
-**Next milestone:** An independent prediction test against a qualified experimental dataset from a real material.
+**Next milestone:** Establish a reproducible experimental benchmark with independently sourced model inputs and held-out measurements. Compare agreement, discrepancies and observables beyond the model’s scope.
 
 See the [scientific results register](RESEARCH_RESULTS.md) for precise claims, methods and limitations.
 
