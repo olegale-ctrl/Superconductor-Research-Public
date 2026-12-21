@@ -12,3 +12,14 @@ This register records the scope of each result. The supporting runs and proofs d
 | SC-PREDICT: can a bounded surrogate be checked independently? | A synthetic prototype validates affine box certificates with exact rational arithmetic and uses Arb for a simplified pairing-temperature surrogate. | Tested within the synthetic contract, 15/15 tests in each Python mode. The Sn isotope and MgB₂ pressure and biaxial-strain pilots each remain data-insufficient. |
 
 Pairing onsets are model quantities. Material validation requires qualified measurements and a test of the model-to-experiment comparison. Negative and unresolved results are retained because they determine which claims and predictions are supportable.
+
+
+## Recent internal qualification
+
+| Topic | Status | Scope |
+| --- | --- | --- |
+| Mathematical model comparison | Research in progress | Synthetic operator results are scoped to their stated models; conventional microscopic operators require separate qualification. |
+| Numerical solver verification | Internal acceptance with limitations | Targeted residual and diagnostic tests within selected discrete numerical modes; broader compatibility and physical validation remain open. |
+| Experimental spectroscopy | Data foundation partial | Provenance, processing and uncertainty must be resolved before independent material prediction. |
+
+No unpublished proofs, patch details or primary data are included in this public summary.

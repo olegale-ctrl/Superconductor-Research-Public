@@ -12,3 +12,8 @@ The [six-month program](RESEARCH_PROGRAM.md) sets a planning horizon. Progress d
 | Seek independent scientific review | Provide traceable evidence subject to usage rights, request checks of assumptions and attempt to reproduce adverse findings. Advance claims only to the scope the evidence supports. |
 
 Two tracks proceed in parallel. The mathematical track extends rigorous results beyond current finite benchmarks. The experimental track connects predictions to measured quantities, starting with conventional reference materials and including multiband, cuprate, hydride and nickelate benchmarks. A material recommendation depends on evidence from both tracks.
+
+
+## Physical qualification gate
+
+Advance independently reproducible mathematical work alongside literature and data qualification. Use matched sample-specific inputs and observations to compare predicted magnitudes with measurement uncertainty before selecting an experiment. If model transfer or data sufficiency is unresolved, retain the corresponding synthetic result and defer material-specific claims.

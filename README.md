@@ -72,3 +72,8 @@ See [Scientific Collaboration](SCIENTIFIC_COLLABORATION.md) for details.
 - [Verification methodology](VERIFICATION.md)
 - [Reproducibility](REPRODUCIBILITY.md)
 - [Scientific collaboration](SCIENTIFIC_COLLABORATION.md)
+
+
+## Current research priorities
+
+The project is distinguishing mathematical benchmark models from conventional microscopic pairing equations. We also examine numerical software reliability and the provenance of experimental spectroscopy inputs. Internal solver verification has been completed within a limited numerical scope. Material-level predictions remain subject to data qualification, independent checks and experimental uncertainty. We welcome collaboration on matched numerical and experimental benchmarks.

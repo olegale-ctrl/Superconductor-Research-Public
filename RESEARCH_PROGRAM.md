@@ -12,3 +12,8 @@ Months are relative to program approval. Each month ends with a decision on whet
 | 6 | Review evidence and select a discriminating measurement | A decision record covering supported results, unresolved signs, and a proposed measurement with the accuracy required to distinguish competing explanations. Where no case qualifies, deliver a quantified data gap and retain the synthetic scope. |
 
 Parallel work during months 2–4 can address the mathematics and data audit independently. The experimental decision depends on both evidence streams. The program treats inconclusive and negative findings as decision inputs.
+
+
+## Entry criteria for new research
+
+Before scaling numerical work, establish the physical model, relevant published work, matched experimental inputs, the expected effect size relative to measurement uncertainty, and an independent review. Where critical model assumptions fail, retain the negative result and reassess the route. Prioritize benchmark materials for which numerical inputs and experimental observations can both be traced.

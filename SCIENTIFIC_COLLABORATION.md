@@ -26,3 +26,8 @@ We also seek solid-state physics expertise, collaboration with experimental grou
 ## Research integrity
 
 We agree on confidentiality, intellectual property and data-use rights before exchanging restricted materials. Authorship and attribution reflect actual contributions. We disclose relevant AI assistance, preserve the evidence needed to reproduce results within agreed access conditions, and make scientific claims only to the extent supported by the evidence.
+
+
+## Current opportunities
+
+We are interested in collaborations on provenance-linked spectroscopy, independently reproducible numerical pairing benchmarks, and the relation between pairing and spatial electromagnetic response. Suitable datasets include explicit sample conditions, measurement criteria, uncertainty and permitted reuse terms. We welcome critical comparisons of theoretical models and experimental observables.

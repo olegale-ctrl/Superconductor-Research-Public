@@ -6,3 +6,8 @@
 4. **Use independent controls.** Check limiting cases, derive critical identities separately and test malformed inputs or deliberately perturbed arithmetic. Record shared assumptions between independent implementations. Verification of an implementation and acceptance by a reviewer are tracked separately.
 5. **Keep experimental evaluation prospective in its scoring.** Qualify provenance, uncertainty and sample comparability before admitting a case. Freeze inputs, prediction and scoring before releasing withheld outcomes. Public historical outcomes can support a masked retrospective evaluation when exposure is documented.
 6. **Report the exact disposition.** Distinguish strict bounds, conditional theorems, finite-grid observations and unresolved effects. Preserve competing explanations and the checks that would discriminate among them.
+
+
+## Numerical software and physical-model transfer
+
+Our internal checks include returned-state equation residuals, nonfinite-result rejection and comparison of diagnostic temperature bounds. A solver's stopping status alone is insufficient to establish convergence. Transferring a mathematical certificate to another operator requires an explicit equivalence or a new proof. A completed software check does not establish experimental validity.
