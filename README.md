@@ -77,3 +77,14 @@ See [Scientific Collaboration](SCIENTIFIC_COLLABORATION.md) for details.
 ## Current research priorities
 
 The project is distinguishing mathematical benchmark models from conventional microscopic pairing equations. We also examine numerical software reliability and the provenance of experimental spectroscopy inputs. Internal solver verification has been completed within a limited numerical scope. Material-level predictions remain subject to data qualification, independent checks and experimental uncertainty. We welcome collaboration on matched numerical and experimental benchmarks.
+
+## Research status
+
+| Status | Scope |
+| --- | --- |
+| Achieved | Selected finite-model calculations have been reproduced under specified numerical assumptions. |
+| Progressed | We have narrowed several numerical error bounds and identified which inputs still need independent checks. |
+| Frozen | Results that depend on withdrawn estimates are excluded from current conclusions pending review. |
+| Open | Whether a positive response in a finite system persists as the system grows remains unresolved. |
+
+See the [verification criteria](VERIFICATION.md), [research program](RESEARCH_PROGRAM.md) and [collaboration opportunities](SCIENTIFIC_COLLABORATION.md).

@@ -31,3 +31,7 @@ We agree on confidentiality, intellectual property and data-use rights before ex
 ## Current opportunities
 
 We are interested in collaborations on provenance-linked spectroscopy, independently reproducible numerical pairing benchmarks, and the relation between pairing and spatial electromagnetic response. Suitable datasets include explicit sample conditions, measurement criteria, uncertainty and permitted reuse terms. We welcome critical comparisons of theoretical models and experimental observables.
+
+## Independent comparison
+
+We welcome proposals to compare finite-size response calculations. Please specify the boundary conditions, particle-number ensemble, temperature, phase convention and uncertainty budget so that both groups can check whether their observables agree.

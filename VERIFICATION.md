@@ -11,3 +11,7 @@
 ## Numerical software and physical-model transfer
 
 Our internal checks include returned-state equation residuals, nonfinite-result rejection and comparison of diagnostic temperature bounds. A solver's stopping status alone is insufficient to establish convergence. Transferring a mathematical certificate to another operator requires an explicit equivalence or a new proof. A completed software check does not establish experimental validity.
+
+## Finite systems and larger scales
+
+A finite-system bound applies to the stated geometry and ensemble. To support a claim about bulk stiffness, we require control of the response as volume increases, including changes in boundary conditions and particle-number constraints. A smaller integration error alone cannot establish the sign of an unmeasured response.

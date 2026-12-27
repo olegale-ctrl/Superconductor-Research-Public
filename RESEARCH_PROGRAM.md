@@ -17,3 +17,7 @@ Parallel work during months 2–4 can address the mathematics and data audit ind
 ## Entry criteria for new research
 
 Before scaling numerical work, establish the physical model, relevant published work, matched experimental inputs, the expected effect size relative to measurement uncertainty, and an independent review. Where critical model assumptions fail, retain the negative result and reassess the route. Prioritize benchmark materials for which numerical inputs and experimental observations can both be traced.
+
+## Decision point for finite-size studies
+
+Compare responses across compatible sizes. Advance a bulk claim only if a verified starting bound exceeds the accumulated uncertainty and losses across scales. Record an inconclusive comparison when the bounds overlap zero.
